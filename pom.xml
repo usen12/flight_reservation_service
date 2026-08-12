@@ -201,7 +201,7 @@
             <plugin>
                 <groupId>org.owasp</groupId>
                 <artifactId>dependency-check-maven</artifactId>
-                <version>12.1.0</version>
+                <version>13.0.0</version>
                 <configuration>
                     <!-- Fail build on High or Critical CVEs (CVSS >= 7) -->
                     <failBuildOnCVSS>7</failBuildOnCVSS>
